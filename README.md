@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Vishvajeet
 
-<!--
-**vishvz/vishvz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack software engineer in Ahmedabad, India. I build the backends behind healthcare and IoT products: telemetry pipelines, multi-tenant data isolation, and booking systems that don't double-book.
 
-Here are some ideas to get you started:
+-  Software Developer at Netpair Infotech since Dec 2022
+-  Built ingestion for ~50M MQTT messages a day across ~20,000 smart street lights
+-  Took a fleet dashboard from ~20s to under 2s ([how](https://vishvz.vercel.app/writing/mongodb-dashboard-20s-to-2s))
+-  Portfolio and case studies: **[vishvz.vercel.app](https://vishvz.vercel.app)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** TypeScript · Node.js · NestJS · Express · FastAPI · React · Next.js · PostgreSQL · MongoDB · Redis · RabbitMQ · MQTT · AWS · Docker
+
+**Selected work**
+
+| Project | What it is |
+| --- | --- |
+| [Qbit CMS](https://vishvz.vercel.app/projects/qbit-cms) | IoT platform for ~20,000 smart street lights |
+| [Oopchar](https://vishvz.vercel.app/projects/oopchar) | Multi-tenant healthcare platform, 7 services behind an API gateway |
+| [Xcare](https://vishvz.vercel.app/projects/xcare) | Live healthcare product used by 10–15 clinics |
+| [Neutron](https://vishvz.vercel.app/projects/neutron) | Healthcare coordination across 5 role-based portals |
+
+📫 [LinkedIn](https://linkedin.com/in/vishvz) · vishvz2495@gmail.com
